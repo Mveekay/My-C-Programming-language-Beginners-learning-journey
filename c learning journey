@@ -1,0 +1,16 @@
+c-learning-journey/
+├── README.md
+├── 01-basics/
+│   ├── hello_world.c
+│   ├── variables.c
+│   └── operators.c
+├── 02-control-flow/
+│   ├── if_else.c
+│   ├── loops.c
+│   └── switch.c
+├── 03-functions/
+├── 04-pointers/
+├── 05-arrays-strings/
+├── 06-structs/
+├── 07-file-handling/
+└── Makefile
